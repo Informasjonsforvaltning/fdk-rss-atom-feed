@@ -31,7 +31,7 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: commonurl
-                  key: FDK_SEARCH_SERVICE_BASE_URI
+                  key: FDK_SEARCH_SERVICE_HOST
           image: fdk-rss-atom-feed
           imagePullPolicy: Always
           ports:
